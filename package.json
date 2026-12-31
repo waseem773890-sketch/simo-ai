@@ -1,0 +1,14 @@
+{
+  "name": "simo-ai",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@capacitor/core": "^7",
+    "@capacitor/android": "^7",
+    "@capacitor/filesystem": "^7",
+    "@capacitor/share": "^7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7"
+  }
+}
